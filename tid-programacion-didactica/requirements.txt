@@ -1,0 +1,8 @@
+# Dependencias de ejecución
+# cv2.aruco forma parte del paquete principal desde OpenCV 4.7 (no se requiere opencv-contrib).
+opencv-python>=4.8
+numpy>=1.24
+
+# Nota Raspberry Pi 5 (Raspberry Pi OS 64-bit):
+#   si `pip install opencv-python` da problemas, usar el paquete del sistema:
+#   sudo apt install python3-opencv   (y crear el venv con --system-site-packages)

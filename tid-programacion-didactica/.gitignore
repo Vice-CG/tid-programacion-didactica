@@ -1,0 +1,51 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+*.egg
+
+# --- Entornos virtuales ---
+.venv/
+venv/
+env/
+ENV/
+
+# --- Tests / cobertura / linters ---
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# --- IDEs ---
+.vscode/
+.idea/
+*.swp
+
+# --- Sistema operativo ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Variables de entorno / secretos ---
+.env
+.env.*
+
+# --- Capturas y grabaciones de pruebas con cámara ---
+captures/
+recordings/
+*.avi
+*.mp4
+*.mkv
+
+# --- Resultados de benchmarks / logs ---
+benchmark_results/
+*.log
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# Las plantillas de fichas (assets/plantillas/*.png) SÍ se versionan a propósito.
