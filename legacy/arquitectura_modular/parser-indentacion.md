@@ -1,3 +1,6 @@
+> **⚠️ Documento histórico — diseño NO implementado.**
+> Describe una propuesta de trabajo futuro (bloques `if` / `else` / `while` / `break` con indentación espacial) para la arquitectura modular archivada en esta carpeta. El sistema final (`control_matriz.py`) **no** implementa condicionales, bucles ni indentación, y reutiliza los IDs 5 y 6 con otro significado (5 = Modo Debug, 6 = Breakpoint).
+
 # Parser con indentación espacial
 
 ## Estado actual

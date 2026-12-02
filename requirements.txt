@@ -1,0 +1,10 @@
+# Dependencias de ejecución de control_matriz.py y de tools/
+# cv2.aruco (ArucoDetector) viene en el paquete principal desde OpenCV 4.7.
+# Alternativa equivalente: opencv-contrib-python>=4.7 (no instalar ambos a la vez).
+opencv-python>=4.7
+numpy>=1.24
+
+# Sense HAT (solo Raspberry Pi): NO se instala con pip. Usar los paquetes del sistema:
+#   sudo apt install python3-sense-hat python3-rtimulib
+# y crear el entorno virtual con acceso a ellos (ver docs/manual_usuario.md):
+#   python3 -m venv --system-site-packages .venv

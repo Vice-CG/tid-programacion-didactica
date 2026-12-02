@@ -49,3 +49,4 @@ benchmark_results/
 .ipynb_checkpoints/
 
 # Las plantillas de fichas (assets/plantillas/*.png) SÍ se versionan a propósito.
+# Archivos PNG regenerados con tools/ se crean en la carpeta actual: muévelos a assets/plantillas/.
